@@ -1,0 +1,2 @@
+# our_pythonwork
+2024年C题农作物种植策略问题：Python数学建模考核报告
